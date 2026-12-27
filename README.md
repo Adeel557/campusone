@@ -21,14 +21,14 @@ A desktop **University Campus Management System** with three role-based portals 
 ## Download
 
 <p align="center">
-  <a href="https://github.com/Adeel557/campusone/releases/latest">
+  <a href="https://github.com/Adeel557/campusone/releases/download/v1.0.0/CampusOne-Setup-1.0.0.exe">
     <img src="https://img.shields.io/badge/Download-CampusOne%20v1.0.0%20for%20Windows-6C63FF?style=for-the-badge" alt="Download CampusOne v1.0.0 for Windows">
   </a>
 </p>
 
 | | |
 | :--- | :--- |
-| **Installer** | [`CampusOne-Setup-1.0.0.exe`](https://github.com/Adeel557/campusone/releases/latest) |
+| **Installer** | [`CampusOne-Setup-1.0.0.exe`](https://github.com/Adeel557/campusone/releases/download/v1.0.0/CampusOne-Setup-1.0.0.exe) |
 | **Version** | v1.0.0 |
 | **Platform** | Windows |
 | **Size** | ~35.8 MB |

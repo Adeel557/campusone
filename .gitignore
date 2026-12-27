@@ -1,0 +1,61 @@
+# ---------------------------------------------------------------------------
+# Build output
+# ---------------------------------------------------------------------------
+target/
+build/
+out/
+bin/
+*.class
+
+# ---------------------------------------------------------------------------
+# Local database cluster, data files and logs (created by scripts/start-db.ps1)
+# ---------------------------------------------------------------------------
+.localdb/
+pgdata/
+*.log
+*.pid
+pg_ctl*.out
+pg_ctl*.err
+pgctl-start.*
+init-password.tmp
+
+# ---------------------------------------------------------------------------
+# Local configuration and secrets (may contain real passwords / keys)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+db.properties
+db.properties.*
+!.env.example
+.pgpass
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets.*
+credentials.*
+*.secret
+
+# ---------------------------------------------------------------------------
+# Installers, archives and packaged binaries
+# ---------------------------------------------------------------------------
+*.exe
+*.msi
+*.zip
+*.tar.gz
+*.tmp
+
+# ---------------------------------------------------------------------------
+# IDE / OS clutter
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+Thumbs.db
+desktop.ini
+.DS_Store
